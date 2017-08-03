@@ -1,0 +1,3 @@
+Welcome to the Wiki! These pages are intended for people that want to build their own extensions or projects they can use in TIBCO Cloud Integration. 
+
+You can find useful information on documentation, building code and pre-requisites in the navigation bar (on the right). If you're looking for docs on how to use TIBCO Cloud Integration please visit our [docs](https://integration.cloud.tibco.com/docs/index.html) page
