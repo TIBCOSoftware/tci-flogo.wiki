@@ -4,6 +4,7 @@
 * [[Prerequisites]]
 * [[Setting up your dev environment]]
 * [[Code organization]]
+* [[Create an Activity]]
 
 **Documentation**
 * [TCI docs](https://integration.cloud.tibco.com/docs/index.html)
