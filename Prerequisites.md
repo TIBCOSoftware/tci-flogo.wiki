@@ -13,4 +13,4 @@ Right now you can create the following extensions:
 * Activity - Add new activities to Web Integrator. An activity takes one or more inputs and construct one or more output values.
 * Connector - Add new connection type to Web Integrator. A connector defines one or more configurations and makes connection with external services for example Marketo, Databases, etc.
 
-Sounds exciting? Let's get started! 
+Sounds exciting? Let's get [started](https://github.com/TIBCOSoftware/tci/wiki/Setting-up-your-dev-environment)! 
