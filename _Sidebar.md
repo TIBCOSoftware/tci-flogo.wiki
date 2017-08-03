@@ -5,9 +5,12 @@
 * [[Setting up your dev environment]]
 * [[Code organization]]
 * [[Create an Activity]]
-* [[Simple Concat Activity]]
-* [[Upload to TIBCO Cloud Integration]]
 * [[Advanced display settings]]
+* [[Upload to TIBCO Cloud Integration]]
+
+**Samples
+* [[Simple Concat Activity]]
+* [[Concat activity with separator]]
 
 **Documentation**
 * [TCI docs](https://integration.cloud.tibco.com/docs/index.html)
