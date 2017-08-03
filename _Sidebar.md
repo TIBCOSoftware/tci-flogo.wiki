@@ -8,7 +8,7 @@
 * [[Advanced display settings]]
 * [[Upload to TIBCO Cloud Integration]]
 
-**Samples
+**Samples**
 * [[Simple Concat Activity]]
 * [[Concat activity with separator]]
 
