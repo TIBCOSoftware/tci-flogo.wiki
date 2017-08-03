@@ -6,6 +6,7 @@
 * [[Code organization]]
 * [[Create an Activity]]
 * [[Advanced display settings]]
+* [[UI handling]]
 * [[Upload to TIBCO Cloud Integration]]
 
 **Samples**
