@@ -5,7 +5,7 @@
 * [[Setting up your dev environment]]
 * [[Code organization]]
 * [[Create an Activity]]
-* [[Sample Concat Activity]]
+* [[Simple Concat Activity]]
 * [[Upload to TIBCO Cloud Integration]]
 
 **Documentation**
