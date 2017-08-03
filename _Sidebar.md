@@ -5,6 +5,7 @@
 * [[Setting up your dev environment]]
 * [[Code organization]]
 * [[Create an Activity]]
+* [[Create a Connector]]
 * [[Advanced display settings]]
 * [[UI handling]]
 * [[Upload to TIBCO Cloud Integration]]
