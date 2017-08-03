@@ -14,6 +14,7 @@
 * [[Simple Concat Activity]]
 * [[Concat activity with separator]]
 * [[Concat activity with choices]]
+* [[SQS Connector with activities]]
 
 **Documentation**
 * [TCI docs](https://integration.cloud.tibco.com/docs/index.html)
