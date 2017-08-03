@@ -12,6 +12,7 @@
 **Samples**
 * [[Simple Concat Activity]]
 * [[Concat activity with separator]]
+* [[Concat activity with choices]]
 
 **Documentation**
 * [TCI docs](https://integration.cloud.tibco.com/docs/index.html)
