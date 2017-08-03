@@ -7,6 +7,7 @@
 * [[Create an Activity]]
 * [[Simple Concat Activity]]
 * [[Upload to TIBCO Cloud Integration]]
+* [[Advanced display settings]]
 
 **Documentation**
 * [TCI docs](https://integration.cloud.tibco.com/docs/index.html)
