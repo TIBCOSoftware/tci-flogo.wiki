@@ -1,7 +1,9 @@
 [Home](https://github.com/TIBCOSoftware/tci/wiki)
 
 **Contributing**
-
+[[Prerequisites]]
+[[Setting up your dev environment]]
+[[Code organization]]
 
 **Documentation**
 * [TCI docs](https://integration.cloud.tibco.com/docs/index.html)
