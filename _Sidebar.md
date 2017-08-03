@@ -6,6 +6,7 @@
 * [[Code organization]]
 * [[Create an Activity]]
 * [[Sample Concat Activity]]
+* [[Upload to TIBCO Cloud Integration]]
 
 **Documentation**
 * [TCI docs](https://integration.cloud.tibco.com/docs/index.html)
