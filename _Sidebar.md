@@ -15,6 +15,9 @@
 * [[Concat activity with separator]]
 * [[Concat activity with choices]]
 * [[SQS Connector with activities]]
+    * The [[SQS Connector]]
+    * The [[SQS Send Message Activity]]
+    * The [[SQS Receive Message Activity]]
 
 **Documentation**
 * [TCI docs](https://integration.cloud.tibco.com/docs/index.html)
