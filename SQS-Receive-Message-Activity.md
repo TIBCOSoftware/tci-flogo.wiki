@@ -15,7 +15,7 @@ To receive a message from Amazon SQS we'll create a Receive Message activity. Th
        "visible": true,
        "smallIcon": "sqsreceivemessage-small-icon.png",
        "largeIcon": "sqsreceivemessage-large-icon.png",
-       "description": "This activity receives a message from the queue",
+       "description": "This activity receives a message from the queue"
     },
   
     "ref": "github.com/TIBCOSoftware/tci/examples/AWS/activity/sqsreceivemessage",
