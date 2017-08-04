@@ -19,7 +19,7 @@ The connector will use a bunch of files `connector.json` for the model and `conn
        "largeIcon": "sqs-large-icon.png"
     },
  
-    "ref": "AWS/connector/sqs",
+    "ref": "github.com/TIBCOSoftware/tci/examples/AWS/connector/sqs",
      
     "settings": [
            {
@@ -135,7 +135,7 @@ export class TibcoSQSConnectorContribution extends WiServiceHandlerContribution 
          let region: IFieldDefinition = context.getField("region");
          if( accessKeyId.value && secreteKey.value && region.value) {
             // Enable Connect button
-            return ValidationResult.newValidationResult().setReadonly(false)
+            return ValidationResult.newValidationResult().setReadonly(false);
          }
       }
        return null;
@@ -154,9 +154,9 @@ export class TibcoSQSConnectorContribution extends WiServiceHandlerContribution 
          let params = {};
 		 sqs.listQueues(params, function(err, data) {
   		    if (err) {
-    		   return ActionResult.newResult().setError("Failed to connect to SQS service due to error: ".concat(err));
+    		   return ActionResult.newResult().setError("AWS-SQS-4000","Failed to connect to SQS service due to error: ".concat(err));
   		    } else {
-    		  return ActionResult.newResult().setError("Successfully connected to SQS service");
+    		  return ActionResult.newResult().setError("AWS-SQS-1000", "Successfully connected to SQS service");
   		    }
 		 });
        }
