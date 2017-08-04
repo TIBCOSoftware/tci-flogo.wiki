@@ -22,7 +22,7 @@ The first step is tocCreate a folder named **concat** in the TIBCO category wit
        "description": "This activity returns concatenation of two strings",
     },
  
-    "ref": "TIBCO/activity/concat",
+    "ref": "github.com/TIBCOSoftware/tci/examples/TIBCO/activity/concat",
     "inputs": [
            {
             "name": "firstString",
