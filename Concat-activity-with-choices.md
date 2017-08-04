@@ -22,7 +22,7 @@ We need two TypeScript files for our Concat activity. In those files we'll make 
        "description": "This activity returns concatenation of two strings",
     },
  
-    "ref": "TIBCO/activity/concat",
+    "ref": "github.com/TIBCOSoftware/tci/examples/TIBCO/activity/concat",
     "inputs": [
            {
             "name": "firstString",
