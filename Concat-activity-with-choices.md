@@ -19,7 +19,7 @@ We need two TypeScript files for our Concat activity. In those files we'll make 
        "visible": true,
        "smallIcon": "concat-small-icon.png",
        "largeIcon": "concat-large-icon.png",
-       "description": "This activity returns concatenation of two strings",
+       "description": "This activity returns concatenation of two strings"
     },
  
     "ref": "github.com/TIBCOSoftware/tci/examples/TIBCO/activity/concat",
