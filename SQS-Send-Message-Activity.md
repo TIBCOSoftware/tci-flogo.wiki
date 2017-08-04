@@ -16,7 +16,7 @@ To send a message to Amazon SQS we'll create a Send Message activity.
        "visible": true,
        "smallIcon": "sqssendmessage-small-icon.png",
        "largeIcon": "sqssendmessage-large-icon.png",
-       "description": "This activity sends a message to the queue",
+       "description": "This activity sends a message to the queue"
     },
  
     "ref": "github.com/TIBCOSoftware/tci/examples/AWS/activity/sqssendmessage",
