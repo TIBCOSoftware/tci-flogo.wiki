@@ -39,9 +39,8 @@ It is very easy to develop an activity for Web Integrator. Just create the mode
     },
  
     // This value is used by runtime to load the activity implantation.
-    // It must follow below naming scheme.
-    // Add your Github repository path in case you are hosting your contributions on github.com
-    // e.g. "github.com/<GITHUB USERNAME>/wi-contributions/<CATEGORY SPECIFIED IN DISPLAY CONFIGURATION>/activity/<LOWER CASE ACTIVITY NAME>",
+    // Prepend your Github repository path in case you are hosting your contributions on github.com.
+    // e.g. "ref": "github.com/TIBCOSoftware/tci/examples/TIBCO/activity/concat"
     "ref":  "<CATEGORY SPECIFIED IN DISPLAY CONFIGURATION>/activity/<LOWER CASE ACTIVITY NAME>",
      
     // One or more activity inputs
