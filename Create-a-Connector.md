@@ -35,8 +35,8 @@ While you can collect user inputs for each individual activity to connect to Saa
  
     // ref value must be unique and should not conflict with any other connectors.
     // It must be category name followed by lower case connector name.
-    // Add your Github repository path in case you are hosting your contributions on github.com
-    // e.g. "github.com/<GITHUB USERNAME>/wi-contributions/<CATEGORY SPECIFIED IN DISPLAY CONFIGURATION>/connector/<LOWER CASE CONNECTOR NAME>",
+    // Prepend your Github repository path in case you are hosting your contributions on github.com.
+    // e.g. "ref": "github.com/TIBCOSoftware/tci/examples/AWS/connector/sqs"
     "ref": "<CATEGORY SPECIFIED IN DISPAY CONFIGURATION>/connector/<LOWER CASE CONNECTOR NAME>",
      
     // One or more configuration fields
