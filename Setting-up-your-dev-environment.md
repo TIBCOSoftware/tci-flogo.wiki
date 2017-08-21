@@ -207,7 +207,7 @@ dependencies as they need to run and execute in the same environment.
     "pretest:headless": "./test-setup.sh && npm run build:test",
     "test:headless": "karma start karma.conf.js --single-run --browsers PhantomJS",
     "posttest:headless": "cat coverage/teamcity.txt; npm run js-zip",
-    "zip": "node ./node_modules/.bin/jszip ./<contribution-folder> -o ../contribution.zip",
+    "zip": "node ./node_modules/.bin/jszip activity/ connector/ -o ../contribution.zip",
     "lint": "tslint ./src/**/*.ts -t verbose"
   },
   "private": true,
@@ -262,6 +262,7 @@ dependencies as they need to run and execute in the same environment.
     "perfect-scrollbar": "0.6.16",
     "plugin-typescript": "7.0.6",
     "primeng": "2.0.6",
+    "progress": "2.0.0",
     "reflect-metadata": "0.1.10",
     "request": "2.80.0",
     "rxjs": "5.1.1",
@@ -269,7 +270,7 @@ dependencies as they need to run and execute in the same environment.
     "type-of-is": "3.5.1",
     "typescript": "2.2.1",
     "util": "0.10.3",
-    "wi-studio": "file:<path/to/wi-studio.tar.gz>",
+    "wi-studio": "file:wi-studio",
     "zone.js": "0.7.6"
   },
   "devDependencies": {
@@ -288,6 +289,7 @@ dependencies as they need to run and execute in the same environment.
     "@types/node": "7.0.4",
     "@types/node-uuid": "0.0.28",
     "@types/pegjs": "^0.10.0",
+    "@types/progress": "2.0.0",
     "@types/reflect-metadata": "0.0.5",
     "@types/request": "0.0.40",
     "@types/selenium-webdriver": "2.53.39",
@@ -331,7 +333,7 @@ dependencies as they need to run and execute in the same environment.
     "rimraf": "2.6.1",
     "tslint": "4.5.1",
     "typemoq": "^1.4.2",
-    "typescript": "^2.2.2",
+    "typescript": "^2.2.2"
   }
 }
 ~~~
@@ -382,11 +384,7 @@ their respective folder names.
     "exclude": [
         "node_modules/**",
         "testing/**",
-        "src/**",
-    ],
-    "include": [
-        "<category>/<activity>/**/*.ts",
-        "<category>/<connector>/**/*.ts"
+        "src/**"
     ]
 }
 ~~~
