@@ -169,12 +169,15 @@ contributions(extensions) for TIBCO Web-Integrator product.
 
 The SDK package comes with its own package.json dependencies
 which are installed when wi-studio is installed. The wi-studio
-can be downloaded from GitHub <URL> or downloaded as wi-studio.zip file
-and installed using one of the following ways using npm installer:-
+can be downloaded from [Web Integrator GitHub Releases](https://github.com/TIBCOSoftware/tci-webintegrator/releases/latest)
+as wi-studio.tar.gz file and installed using npm installer after the
+package.json is creates as explained in the [Contribution Dependencies step](#package-json):-
 
 ```
-    tar xzvf wi-studio.tar.gz
-    npm install <unzipped wi-studio folder>
+    cd <workspace folder>
+    curl -sSO https://github.com/TIBCOSoftware/tci-webintegrator/releases/download/<version>/wi-studio.tar.gz
+    tar xzvf wi-studio.tar.gz               # This unzips the contents into wi-studio folder
+    npm install
 ````
 
 ### Contribution Dependencies (package.json)<a name="package-json"></a>
