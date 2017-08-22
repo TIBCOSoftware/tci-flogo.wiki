@@ -147,15 +147,15 @@ src/
 To get started you'll need to get [flogo-lib](https://github.com/TIBCOSoftware/flogo-lib) and [flogo-contrib](https://github.com/TIBCOSoftware/flogo-contrib) from [Project Flogo](http://www.flogo.io/) using the commands below which will add them into your $GOPATH.
 
 ```
-    go get https://github.com/TIBCOSoftware/flogo-lib
-    go get https://github.com/TIBCOSoftware/flogo-contrib
+    go get github.com/TIBCOSoftware/flogo-lib/...
+    go get github.com/TIBCOSoftware/flogo-contrib/...
 ```
 The GO code can be compiled and tested locally from the command line as follows
 
 ```
     cd $GOPATH/<workspace folder>/src/<MyExtension folder>
-    go build ./...
-    go test ./...
+    go build ./activity/... ./connector/...
+    go test ./activity/... ./connector/...
 ```
 The runtime API docs are available at:
     * https://godoc.org/github.com/TIBCOSoftware/flogo-lib/core/activity
