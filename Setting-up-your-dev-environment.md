@@ -4,7 +4,8 @@
 1. [Setting up Runtime Development Environment](#runtimedev)
 1. [Setup the Environment Variables](#environment)
 1. [Folder Structure for Contributions](#source-folder)
-1. [Setup Intellij Webstorm for GO language](#intellij-setup)
+1. [Setup Visual Studio Code](#vscode-setup)
+1. [Setup Intellij Webstorm](#intellij-setup)
 1. [Set up Runtime GO libraries](#runtime-go)
 1. [Set up Design-time Development Environment](#setup-design-time)
 1. [Web Integrator Studio SDK Installation](#sdk-install)
@@ -116,7 +117,7 @@ src/
     ... (many more repositories and packages omitted) ...
 ```
 
-## Setup Visual Studio Code
+## Setup Visual Studio Code<a name="vscode-setup"></a>
 
    * Insatll Go Extension - The extension can be installed from the
     **EXTENSIONS** marketplace in visual studio code.
@@ -127,7 +128,7 @@ src/
 
    * Visual Studio Code uses the variables set in the [Envrionment variables](#environment) above
 
-## Setup Intellij Webstorm for GO language <a name="intellij-setup"></a>
+## Setup Intellij Webstorm <a name="intellij-setup"></a>
 
    * Install Go Plugin - The plugin can be downloaded from the **Preferences** dialog in Webstorm IDE
 
