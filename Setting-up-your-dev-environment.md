@@ -68,6 +68,17 @@ src/
     ... (many more repositories and packages omitted) ...
 ```
 
+## Setup Visual Studio Code
+
+   * Insatll Go Extension - The extension can be installed from the
+    **EXTENSIONS** marketplace in visual studio code.
+
+        ![VSCode Go language Extension installation](./images/goextension-vscode-install.png)
+
+   * For more information on the commands and information about IntelliSense visit [Go programming in VS Code](https://code.visualstudio.com/docs/languages/go)
+
+   * Visual Studio Code uses the variables set in the [Envrionment variables](#environment) above
+
 ## Setup Intellij Webstorm
 
    * Install Go Plugin - The plugin can be downloaded from the
