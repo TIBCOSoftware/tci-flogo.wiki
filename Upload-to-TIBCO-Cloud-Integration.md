@@ -12,6 +12,5 @@ How to verify a successful upload?
 * All connector contributions must be listed when new connection is being created.
 * All activity contributions must be listed under the category when new activity is being added to the flow.
 
-Note: 
-***
-Upload is not incremental. When same category is uploaded again, any existing contributions for given category would be deleted from the backend storage. 
+_Note: 
+Upload is not incremental. When same category is uploaded again, any existing contributions for given category would be deleted from the backend storage._
