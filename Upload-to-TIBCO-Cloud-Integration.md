@@ -6,6 +6,8 @@ Follow below steps to upload your contribution:
 2. Login into your TIBCO Cloud Integration account and click on _**Extensions**_ section.
 3. Upload zip file created in step #1. Uploaded artifacts would be stored in the backend storage. 
 
+Refer [Web Integrator Apps](https://integration.cloud.tibco.com/docs/index.html) documentation for more details.
+
 Once upload is successful, you should be able to use all uploaded contributions in the Web Integrator applications.
  
 How to verify a successful upload?
