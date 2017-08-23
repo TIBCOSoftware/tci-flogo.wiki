@@ -24,13 +24,9 @@ While you can collect user inputs for each individual activity to connect to Saa
        // Make this connector visible/invisible
        "visible": true,
        // Path to the small icon file.
-       // Size Limit:1KB
+       // Size Limit:2KB
        // Format: PNG, SVG
-       "smallIcon": "jdbc-small-icon.png",
-       // Path to the small icon file.
-       // Size Limit: 2KB
-       // Format: PNG, SVG
-       "largeIcon": "jdbc-large-icon.png"
+       "smallIcon": "jdbc-small-icon.png"
     },
  
     // ref value must be unique and should not conflict with any other connectors.
@@ -39,8 +35,29 @@ While you can collect user inputs for each individual activity to connect to Saa
     // e.g. "ref": "github.com/TIBCOSoftware/tci/examples/AWS/connector/sqs"
     "ref": "<CATEGORY SPECIFIED IN DISPAY CONFIGURATION>/connector/<LOWER CASE CONNECTOR NAME>",
      
+     // Name of the field corresponding to connection name.
+     // This is required configuration.
+     "keyfield": "name",
+     
     // One or more configuration fields
     "settings": [
+           {
+              "name": "name",
+              "type": "string",
+              "required": true,
+              "display": {
+                 "name": "Connection Name",
+                 "description": "Name of the connection"
+              }
+           },
+           {
+             "name": "description",
+             "type": "string",
+             "display": {
+                "name": "Description",
+                "description": "Connection description"
+             }
+           },
            {
             // Name of the field
             "name": "field1",
