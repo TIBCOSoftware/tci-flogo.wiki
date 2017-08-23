@@ -18,7 +18,6 @@ We need two TypeScript files for our Concat activity. In those files we'll make 
        "category": "TIBCO",
        "visible": true,
        "smallIcon": "concat-small-icon.png",
-       "largeIcon": "concat-large-icon.png",
        "description": "This activity returns concatenation of two strings"
     },
  
@@ -221,3 +220,4 @@ func (a *ConcatActivity) Eval(context activity.Context) (done bool, err error) {
 }
 
 ```
+Try [Concat](../examples/TIBCO) sample.
