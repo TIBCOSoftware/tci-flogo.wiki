@@ -15,7 +15,7 @@ The connector will use a bunch of files `connector.json` for the model and `conn
        "description": "This is Amazon SQS connector",
        "category": "AWS",
        "visible": true,
-       "smallIcon": "sqs-small-icon.png"
+       "smallIcon": "sqs.png"
     },
  
     "ref": "github.com/TIBCOSoftware/tci/examples/AWS/connector/sqs",
