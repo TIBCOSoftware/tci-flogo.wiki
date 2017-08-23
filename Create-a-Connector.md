@@ -25,7 +25,7 @@ While you can collect user inputs for each individual activity to connect to Saa
        "visible": true,
        // Path to the small icon file.
        // Size Limit:2KB
-       // Format: PNG, SVG
+       // Supported Format: PNG
        "smallIcon": "jdbc-small-icon.png"
     },
  
