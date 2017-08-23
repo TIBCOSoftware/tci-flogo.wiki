@@ -15,13 +15,29 @@ The connector will use a bunch of files `connector.json` for the model and `conn
        "description": "This is Amazon SQS connector",
        "category": "AWS",
        "visible": true,
-       "smallIcon": "sqs-small-icon.png",
-       "largeIcon": "sqs-large-icon.png"
+       "smallIcon": "sqs-small-icon.png"
     },
  
     "ref": "github.com/TIBCOSoftware/tci/examples/AWS/connector/sqs",
-     
+    "keyfield": "name",
     "settings": [
+           {
+              "name": "name",
+              "type": "string",
+              "required": true,
+              "display": {
+                 "name": "Connection Name",
+                 "description": "Name of the connection"
+              }
+           },
+           {
+              "name": "description",
+              "type": "string",
+              "display": {
+                 "name": "Description",
+                 "description": "Connection description"
+              }
+           }, 
            {
             "name": "accessKeyId",
             "type": "string",
