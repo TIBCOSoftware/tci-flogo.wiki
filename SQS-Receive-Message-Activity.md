@@ -12,7 +12,7 @@ To receive a message from Amazon SQS we'll create a Receive Message activity. Th
 	"display": {
 		"category": "AWS",
 		"visible": true,
-		"smallIcon": "sqsreceivemessage-small-icon.svg",
+		"smallIcon": "sqsreceivemessage.png",
 		"description": "This activity receives a message from the standard queue"
 	},
 	"ref": "github.com/TIBCOSoftware/tci-webintegrator/examples/AWS/activity/sqsreceivemessage",
