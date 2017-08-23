@@ -17,7 +17,7 @@ The first step is tocCreate a folder named **concat** in the TIBCO category wit
     "display": {
        "category": "TIBCO",
        "visible": true,
-       "smallIcon": "concat-small-icon.png"
+       "smallIcon": "concat.png",
        "description": "This activity returns concatenation of two strings"
     },
  
