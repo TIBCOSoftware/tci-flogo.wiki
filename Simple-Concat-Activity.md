@@ -147,7 +147,6 @@ func TestEval(t *testing.T) {
         assert.Equal(t, result, "Hello#World!")
 }
 ```
-Try [Concat](../examples/TIBCO) sample.
 
 ### Test your code!
 You can test your runtime code using [Project Flogo](http://www.flogo.io/).
