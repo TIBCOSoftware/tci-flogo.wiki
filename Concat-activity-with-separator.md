@@ -15,7 +15,6 @@ Let's enhance our Concat activity tolet users select a separator for concatenati
        "category": "TIBCO",
        "visible": true,
        "smallIcon": "concat-small-icon.png",
-       "largeIcon": "concat-large-icon.png",
        "description": "This activity returns concatenation of two strings"
     },
  
