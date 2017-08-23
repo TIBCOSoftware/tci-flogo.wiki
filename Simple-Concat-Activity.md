@@ -107,7 +107,7 @@ import (
 	"testing"
 	"github.com/TIBCOSoftware/flogo-contrib/action/flow/test"
 	"github.com/TIBCOSoftware/flogo-lib/core/activity"
-    "github.com/stretchr/testify/assert"
+        "github.com/stretchr/testify/assert"
 	"io/ioutil"
 )
 
@@ -137,12 +137,14 @@ func TestEval(t *testing.T) {
 	act := NewActivity(getActivityMetadata())
 	tc := test.NewTestActivityContext(act.Metadata())
 	//setup attrs
-	tc.SetInput("firstString", "Hello ")
-    tc.SetInput("secondString", "World! ")
-	done, err := act.Eval(tc)
-    assert.Nil(t, err)
-    result := tc.GetOutput("result")
-    assert.Equal(t, result, "Hello World!")
+	tc.SetInput("firstString", "Hello")
+        tc.SetInput("secondString", "World!")
+        tc.SetInput("useSeparator", true)
+        tc.SetInput("separator", "#")
+        _, err := act.Eval(tc)
+        assert.Nil(t, err)
+        result := tc.GetOutput("result")
+        assert.Equal(t, result, "Hello#World!")
 }
 ```
 
