@@ -30,7 +30,7 @@ It is very easy to develop an activity for Web Integrator. Just create the mode
        "visible": true,
        // Path to the small icon file.
        // Size Limit:2KB
-       // Format: PNG, SVG
+       // Supported Format: PNG
        "smallIcon": "demo-small-icon.png"
     },
  
