@@ -274,58 +274,6 @@ Users will be presented with True or False choice.
 
 <tr>
 
-<td colspan="1">Checkbox</td>
-
-<td colspan="1">
-
-Render field as a checkbox field.
-
-The field type must be **string.**
-
-The field value would be a comma separated string of all options selected by the user.
-
-</td>
-
-<td colspan="1">
-
-<span>“display”: {</span>  
-<span>"name": \<DISPLAY LABEL\>,</span>  
-<span>"description":\<DESCRIPTION>,</span>
-
-"type": "checkbox"  
-<span>}</span>
-
-<span>"allowed": ["OPTION1",<span>"OPTION2",<span>"OPTION3"</span></span> ],</span>
-
-<span>"value": "<span>OPTION2,<span>OPTION3</span></span>"</span>
-
-</td>
-
-<td colspan="1">
-
-<span>{</span>  
-<span>"name": "days",</span>  
-<span>"type": "string",</span>  
-<span>"required": true,</span>  
-**“display”: {**  
-****"name":"Select a day ",**  
-**"description": "Select a day for the audit",****
-
-********"type": "checkbox"********
-
-**}**
-
-"allowed": ["Monday", "Wednesday", "Friday"],
-
-"value": "Monday"  
-<span>}</span>
-
-</td>
-
-</tr>
-
-<tr>
-
 <td>Dropdown</td>
 
 <td colspan="1">
