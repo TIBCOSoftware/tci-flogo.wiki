@@ -24,7 +24,8 @@ It is very easy to develop an activity for Web Integrator. Just create the mode
     "display": {
        // Activity description
        "description": "This is demo activity",
-       // Category under which this activity will be displayed
+       // Category under which this activity will be displayed.
+       // **Category name must not contain special characters or spaces**.
        "category": "TIBCO",
        // Make this activity visible/invisible under given category
        "visible": true,
