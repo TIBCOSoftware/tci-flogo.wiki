@@ -19,7 +19,8 @@ While you can collect user inputs for each individual activity to connect to Saa
     "display": {
        // Connector description
        "description": "This is TIBCO JDBC connector",
-       // Category under which this connector will be displayed
+       // Category under which this connector will be displayed.
+       // Category name must not contain special characters or spaces.
        "category": "TIBCO",
        // Make this connector visible/invisible
        "visible": true,
