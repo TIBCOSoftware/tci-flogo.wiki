@@ -108,8 +108,7 @@ Every extension must write the runtime code in **Go** (_activity.go_). You can
 
 ## Folder Layout 
 Your contributions must follow below folder layout.
-
-![AA](https://github.com/TIBCOSoftware/tci-webintegrator/images/layout.png)
+![AA](https://github.com/TIBCOSoftware/tci-webintegrator/blob/master/images/layout.png)
 
 where,
 
