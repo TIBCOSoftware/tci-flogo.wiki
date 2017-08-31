@@ -109,7 +109,7 @@ Every extension must write the runtime code in **Go** (_activity.go_). You can
 ## Folder Layout 
 Your contributions must follow below folder layout.
 
-![](../images/layout.png)
+![](images/layout.png)
 
 where,
 
