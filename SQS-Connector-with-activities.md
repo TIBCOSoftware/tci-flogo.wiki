@@ -8,7 +8,7 @@ To follow along, please make sure you have:
 
 If you follow along with the steps your layout at the end should be:
 
-![](../images/sqs.png)
+![sqs.png](https://github.com/TIBCOSoftware/tci-webintegrator/blob/master/images/sqs.png)
 
 The steps:
 
