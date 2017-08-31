@@ -108,7 +108,7 @@ Every extension must write the runtime code in **Go** (_activity.go_). You can
 
 ## Folder Layout 
 Your contributions must follow below folder layout.
-![AA](https://github.com/TIBCOSoftware/tci-webintegrator/blob/master/images/layout.png)
+![layout.png](https://github.com/TIBCOSoftware/tci-webintegrator/blob/master/images/layout.png)
 
 where,
 
@@ -116,4 +116,4 @@ where,
 
 \<ActivityX\> - Lower case activity name (In accordance with Golang package naming convention)
 
-\<ConnectorX\> -Lower case connector name
+\<ConnectorX\> - Lower case connector name
