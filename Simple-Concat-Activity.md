@@ -141,7 +141,7 @@ func TestEval(t *testing.T) {
         _, err := act.Eval(tc)
         assert.Nil(t, err)
         result := tc.GetOutput("result")
-        assert.Equal(t, result, "Hello World!")
+        assert.Equal(t, result, "HelloWorld!")
 }
 ```
 
