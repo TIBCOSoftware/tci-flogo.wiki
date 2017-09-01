@@ -53,12 +53,12 @@ First download the [GO language SDK](https://golang.org/dl/) and follow the inst
 ### Setup the Environment Variables <a name="environment"></a>
    * PATH - Should contain the folder where go lang compiler is installed , usually in Unix bases systems it is the */usr/local/go/bin*
    * GOROOT - This variable is set to point to the folder where GO language SDK is installed , which is same as above in */usr/local/go*
-   * GOPATH - This is the workspace directory where the GO compiler finds its [projects based on project namespace](https://golang.org/doc/code.html).
+   * GOPATH - This is set to the workspace directory where the GO compiler finds its [projects based on project namespace](https://golang.org/doc/code.html). We will refer this folder as **workspace** as it involves hosting typescript files also in addition to GO language files in its subfolders. 
 
 ```
     export GOROOT=/usr/local/go
     export PATH=$PATH:$GOROOT/bin
-    export GOPATH=$HOME/<your workspace folder>
+    export GOPATH=$HOME/<your workspace folder path>
 ```
 ### Folder Structure <a name="source-folder"></a>
 A sample Web-Integrator GO Lang project workspace folder will look like this
@@ -183,18 +183,50 @@ The SDK package comes with its own package.json dependencies
 which are installed when wi-studio is installed. The wi-studio
 can be downloaded from [Web Integrator GitHub Releases](https://github.com/TIBCOSoftware/tci-webintegrator/releases/latest)
 as wi-studio.tar.gz file and installed using npm installer after the
-package.json is creates as explained in the [Contribution Dependencies step](#package-json):-
+package.json is creates as explained in the [Contribution Dependencies step](#package-json) :-
 
 ```
-    cd <workspace folder>
-    curl -sSO https://github.com/TIBCOSoftware/tci-webintegrator/releases/download/<version>/wi-studio.tar.gz
-    tar xzvf wi-studio.tar.gz               # This unzips the contents into wi-studio folder
-    npm install
+cd <workspace folder>           # change to your workspace folder
+```
+
+[**Download the wi-studio SDK wi-studio.tar.gz from here to your workspace folder**](https://github.com/TIBCOSoftware/tci-webintegrator/releases/download/1.0.0/wi-studio.tar.gz)
+
+**OR**
+
+Download the wi-studio.tar.gz file inside your workspace folder using curl command as shown below
+
+```
+curl -sSO https://github.com/TIBCOSoftware/tci-webintegrator/releases/download/1.0.0/wi-studio.tar.gz
+```
+Create a temporary folder to unzip the SDK inside it.
+```
+mkdir wi-studio     # make a temp folder i.e. "wi-studio"
+cd wi-studio         # change to temp folder "wi-studio"
+```
+While inside the temporary folder unzip the downloaded wi-studio.tar.gz from the parent folder
+
+```
+tar xzvf ../wi-studio.tar.gz    # This command unzips the contents into current temporary folder
+cd ..    # change folder to the parent
+```
+At this point the wi-studio NPM package can be installed independently from the temporary folder which is a sub folder.
+```
+npm install file:wi-studio
+````
+**OR** 
+It can be installed as a part of the full contribution package dependency install using package.json shown [below](package-json). The package.json looks at the wi-studio temp folder created above to find wi-studio SDK for installation.
+
+```
+npm install 
+
 ````
 
 ### Contribution Dependencies (package.json)<a name="package-json"></a>
-The contribution design time dependencies must match the wi-studio web server application
-dependencies as they need to run and execute in the same environment.
+The contribution design time dependencies match the wi-studio web server application dependencies as they need to run and execute in the same environment. 
+
+You can copy the boilerplate package.json contents shown below to your workspace folder to install all the Typescript compile dependencies.
+
+**PLEASE NOTE** that the package *wi-studio*  points to the local sub folder **wi-studio** using the *file:wi-studio* URI path. You may need to adjust this path if you have downloaded and unzipped the wi-studio SDK to another folder.
 
 ~~~javascript
 {
@@ -366,10 +398,10 @@ dependencies as they need to run and execute in the same environment.
 The typescript compiler (tsc) can take configuration from [command line parameters](https://www.typescriptlang.org/docs/handbook/compiler-options.html) and
 from [tsconfig.json file](https://www.typescriptlang.org/docs/handbook/tsconfig-json.html).
 The initial tsconfig.json can be created using the tsc command which Initializes a TypeScript project and creates a tsconfig.json file.
-
-        tsc --init
-The Web Integrator developer can use the tsconfig.json shown below to start the contribution project and replace the <category>,<activity>,<connector> with
-their respective folder names.
+```
+tsc --init
+```
+You can use the boilerplate tsconfig.json content shown below to your workspace folder.
 
 ~~~javascript
 {
@@ -417,7 +449,7 @@ their respective folder names.
 ~~~
 
 ### Typescript coding style and standard<a name="tslint-json"></a>
-The coding styles are enforced by the *tslint.json* configuration
+The coding styles are enforced by the *tslint.json* configuration. You can copy the boilerplate tslint.json contents shown below to your workspace folder.
 
 ~~~javascript
 {
