@@ -1,3 +1,3 @@
 ### Want to contribute to this Wiki?
 
-[Fork it and send a pull request.](https://github.com/TIBCOSoftware/tci.wiki.git)
+[Fork it and send a pull request.](https://github.com/TIBCOSoftware/tci-webintegrator.wiki.git)
