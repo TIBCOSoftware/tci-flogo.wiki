@@ -138,12 +138,10 @@ func TestEval(t *testing.T) {
 	//setup attrs
 	tc.SetInput("firstString", "Hello")
         tc.SetInput("secondString", "World!")
-        tc.SetInput("useSeparator", true)
-        tc.SetInput("separator", "#")
         _, err := act.Eval(tc)
         assert.Nil(t, err)
         result := tc.GetOutput("result")
-        assert.Equal(t, result, "Hello#World!")
+        assert.Equal(t, result, "Hello World!")
 }
 ```
 
