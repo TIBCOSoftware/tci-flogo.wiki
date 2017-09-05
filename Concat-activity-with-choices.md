@@ -109,7 +109,7 @@ import {
     WiServiceHandlerContribution,
     IValidationResult,
     ValidationResult,
-    IFieldDefinition
+    IFieldDefinition,
     IActivityContribution,
     ActionResult,
     IActionResult
