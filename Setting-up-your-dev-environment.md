@@ -145,23 +145,33 @@ src/
         ![Intellij GOPATH settings](./images/intellij-gopath.png)
 
 ### Set up Runtime GO libraries<a name="runtime-go"></a>
-To get started you'll need to get [flogo-lib](https://github.com/TIBCOSoftware/flogo-lib) and [flogo-contrib](https://github.com/TIBCOSoftware/flogo-contrib) from [Project Flogo](http://www.flogo.io/) using the commands below which will add them into your $GOPATH.
+To get started you'll need to get [flogo-lib](https://github.com/TIBCOSoftware/flogo-lib) and [flogo-contrib](https://github.com/TIBCOSoftware/flogo-contrib) from Project Flogo using the commands below which will add correct version into your GOPATH.
 
+```bash
+	cd ${GOPATH}
+	mkdir -p src/github.com/TIBCOSoftware/
 ```
-    go get github.com/TIBCOSoftware/flogo-lib/...
-    go get github.com/TIBCOSoftware/flogo-contrib/...
+Download the wi-runtime [**wi-runtime.tar.gz**](https://github.com/TIBCOSoftware/tci-webintegrator/releases/download/1.0.0/wi-runtime.tar.gz) to an temporary folder
+*or* Download the [**wi-runtime.tar.gz**](https://github.com/TIBCOSoftware/tci-webintegrator/releases/download/1.0.0/wi-runtime.tar.gz) file using curl command as shown below
+```bash
+	wget --no-check-certificate https://github.com/TIBCOSoftware/tci-webintegrator/releases/download/1.0.0/wi-runtime.tar.gz
 ```
-The GO code can be compiled and tested locally from the command line as follows
+Unzip the wi-runtime.tar.gz and move all file to ${GOPATH}/src/github.com/TIBCOSoftware/
 
+```bash
+	tar xzvf wi-runtime.tar.gz
+	mv flogo-contrib src/github.com/TIBCOSoftware/
+	mv flogo-lib src/github.com/TIBCOSoftware/
+	#Get logrus lib
+	go get github.com/Sirupsen/logrus
 ```
-    cd $GOPATH/<workspace folder>/src/<MyExtension folder>
-    go build ./activity/... ./connector/...
-    go test ./activity/... ./connector/...
-```
-The runtime API docs are available at:
-    * https://godoc.org/github.com/TIBCOSoftware/flogo-lib/core/activity
-    * https://godoc.org/github.com/TIBCOSoftware/flogo-lib/core/data
-
+Now the GOPATH env ready to develop, the Go code can be compiled and tested locally from the command line as follows
+```bash
+	cd $GOPATH/<workspace folder>/src/<MyExtension folder>
+	go build ./activity/... ./connector/...
+	go test ./activity/... ./connector/...
+```		
+The runtime API docs are available at: * https://tibcosoftware.github.io/tci-webintegrator/runtime/wi-runtime/v1.0.0/pkg/github.com/index.html*
 ## Set up Design-time Development Environment<a name="setup-design-time"></a>
 A Web-Integrator extension project design-time involves writing implementations
 of UI interface code with extension metadata provided by the JSON file.
