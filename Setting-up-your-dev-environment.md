@@ -148,28 +148,28 @@ src/
 To get started you'll need to get [flogo-lib](https://github.com/TIBCOSoftware/flogo-lib) and [flogo-contrib](https://github.com/TIBCOSoftware/flogo-contrib) from Project Flogo using the commands below which will add correct version into your GOPATH.
 
 ```bash
-	cd ${GOPATH}
-	mkdir -p src/github.com/TIBCOSoftware/
+cd ${GOPATH}
+mkdir -p src/github.com/TIBCOSoftware/
 ```
 Download the wi-runtime [**wi-runtime.tar.gz**](https://github.com/TIBCOSoftware/tci-webintegrator/releases/download/1.0.0/wi-runtime.tar.gz) to an temporary folder
-*or* Download the [**wi-runtime.tar.gz**](https://github.com/TIBCOSoftware/tci-webintegrator/releases/download/1.0.0/wi-runtime.tar.gz) file using curl command as shown below
+*or* Download the [**wi-runtime.tar.gz**](https://github.com/TIBCOSoftware/tci-webintegrator/releases/download/1.0.0/wi-runtime.tar.gz) file using wget command as shown below
 ```bash
-	wget --no-check-certificate https://github.com/TIBCOSoftware/tci-webintegrator/releases/download/1.0.0/wi-runtime.tar.gz
+wget --no-check-certificate https://github.com/TIBCOSoftware/tci-webintegrator/releases/download/1.0.0/wi-runtime.tar.gz
 ```
 Unzip the wi-runtime.tar.gz and move all file to ${GOPATH}/src/github.com/TIBCOSoftware/
 
 ```bash
-	tar xzvf wi-runtime.tar.gz
-	mv flogo-contrib src/github.com/TIBCOSoftware/
-	mv flogo-lib src/github.com/TIBCOSoftware/
-	#Get logrus lib
-	go get github.com/Sirupsen/logrus
+tar xzvf wi-runtime.tar.gz
+mv flogo-contrib src/github.com/TIBCOSoftware/
+mv flogo-lib src/github.com/TIBCOSoftware/
+#Get logrus lib
+go get github.com/Sirupsen/logrus
 ```
 Now the GOPATH env ready to develop, the Go code can be compiled and tested locally from the command line as follows
 ```bash
-	cd $GOPATH/<workspace folder>/src/<MyExtension folder>
-	go build ./activity/... ./connector/...
-	go test ./activity/... ./connector/...
+cd $GOPATH/<workspace folder>/src/<MyExtension folder>
+go build ./activity/... ./connector/...
+go test ./activity/... ./connector/...
 ```		
 The runtime API docs are available at: * https://tibcosoftware.github.io/tci-webintegrator/runtime/wi-runtime/v1.0.0/pkg/github.com/index.html*
 ## Set up Design-time Development Environment<a name="setup-design-time"></a>
@@ -203,10 +203,10 @@ cd <workspace folder>           # change to your workspace folder
 
 **OR**
 
-Download the wi-studio.tar.gz file inside your workspace folder using curl command as shown below
+Download the wi-studio.tar.gz file inside your workspace folder using wget command as shown below
 
 ```
-curl -sSO https://github.com/TIBCOSoftware/tci-webintegrator/releases/download/1.0.0/wi-studio.tar.gz
+wget --no-check-certificate https://github.com/TIBCOSoftware/tci-webintegrator/releases/download/1.0.0/wi-studio.tar.gz
 ```
 Create a temporary folder to unzip the SDK inside it.
 ```
