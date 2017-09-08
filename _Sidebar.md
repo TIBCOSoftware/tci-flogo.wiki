@@ -21,4 +21,4 @@
 
 **Documentation**
 * [TCI docs](https://integration.cloud.tibco.com/docs/index.html)
-* [API docs](https://github.com/TIBCOSoftware/tci/tree/master/wi-studio-docs)
+* [API docs](https://github.com/TIBCOSoftware/tci-webintegrator/tree/master/docs/designtime/wi-studio/v1.0.0)
