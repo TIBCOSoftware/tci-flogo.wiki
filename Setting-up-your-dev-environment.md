@@ -6,6 +6,7 @@
 1. [Folder Structure for Contributions](#source-folder)
 1. [Setup Visual Studio Code](#vscode-setup)
 1. [Setup Intellij Webstorm](#intellij-setup)
+1. [Online Designtime & Runtime SDK API Documentation](#onlinedoc)
 1. [Set up Runtime GO libraries](#runtime-go)
 1. [Set up Design-time Development Environment](#setup-design-time)
 1. [Web Integrator Studio SDK Installation](#sdk-install)
@@ -128,6 +129,10 @@ src/
 
    * Visual Studio Code uses the variables set in the [Envrionment variables](#environment) above
 
+## Online Documentation <a name="onlinedoc"></a>
+* The runtime API docs are available at: *https://tibcosoftware.github.io/tci-webintegrator/runtime/wi-runtime/v1.0.0/pkg/github.com/index.html*   
+* The designtime API docs are available at: *https://tibcosoftware.github.io/tci-webintegrator/designtime/wi-studio/v1.0.0/index.html*
+
 ## Setup Intellij Webstorm <a name="intellij-setup"></a>
 
    * Install Go Plugin - The plugin can be downloaded from the **Preferences** dialog in Webstorm IDE
@@ -171,7 +176,7 @@ cd $GOPATH/<workspace folder>/src/<MyExtension folder>
 go build ./activity/... ./connector/...
 go test ./activity/... ./connector/...
 ```		
-The runtime API docs are available at: * https://tibcosoftware.github.io/tci-webintegrator/runtime/wi-runtime/v1.0.0/pkg/github.com/index.html*
+
 ## Set up Design-time Development Environment<a name="setup-design-time"></a>
 A Web-Integrator extension project design-time involves writing implementations
 of UI interface code with extension metadata provided by the JSON file.
